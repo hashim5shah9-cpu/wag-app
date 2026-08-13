@@ -91,13 +91,13 @@ class BrushStrokePainter extends CustomPainter {
     final width = size.width;
 
     path.moveTo(0, height * 0.2);
-    path.quadraticCurveTo(width * 0.05, 0, width * 0.15, height * 0.1);
+    path.quadraticBezierTo(width * 0.05, 0, width * 0.15, height * 0.1);
     path.lineTo(width * 0.85, height * 0.05);
-    path.quadraticCurveTo(width, -height * 0.1, width, height * 0.15);
+    path.quadraticBezierTo(width, -height * 0.1, width, height * 0.15);
     path.lineTo(width, height * 0.85);
-    path.quadraticCurveTo(width * 0.95, height * 1.1, width * 0.85, height * 0.9);
+    path.quadraticBezierTo(width * 0.95, height * 1.1, width * 0.85, height * 0.9);
     path.lineTo(width * 0.15, height * 0.95);
-    path.quadraticCurveTo(0, height * 1.1, 0, height * 0.8);
+    path.quadraticBezierTo(0, height * 1.1, 0, height * 0.8);
     path.close();
 
     canvas.drawPath(path, paint);

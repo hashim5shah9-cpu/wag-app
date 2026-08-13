@@ -98,7 +98,7 @@ class AppTheme {
         ),
         iconTheme: const IconThemeData(color: AppColors.white),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         color: AppColors.cardDark,
         elevation: 4,
         shape: RoundedRectangleBorder(
