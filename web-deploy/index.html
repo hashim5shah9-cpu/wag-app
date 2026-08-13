@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAG IT Institute - Your Success Decision!</title>
+    <meta name="description" content="WAG IT Institute - Multi skills training institute offering web development, graphic designing, IT courses. Since 2022.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%230B1038' width='100' height='100' rx='20'/><text x='50' y='65' font-family='Oswald' font-size='40' font-weight='900' fill='%235CA8E8' text-anchor='middle'>WAG</text></svg>">
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div id="splash" class="splash">
+        <div class="splash-content">
+            <div class="splash-logo">WAG</div>
+            <h1 class="splash-title">WAG IT INSTITUTE</h1>
+            <div class="splash-badge">SINCE 2022</div>
+            <p class="splash-tagline">"Your Success Decision!"</p>
+            <div class="splash-loader"></div>
+        </div>
+        <div class="splash-circle-1"></div>
+        <div class="splash-circle-2"></div>
+    </div>
+
+    <!-- Main App -->
+    <div id="app" class="app hidden">
+        <!-- Navigation -->
+        <nav class="navbar" id="navbar">
+            <div class="nav-brand">
+                <div class="nav-logo">WAG</div>
+                <span class="nav-name">WAG IT INSTITUTE</span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#courses" class="nav-link" data-section="courses">Courses</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+                <a href="#enroll" class="nav-link nav-cta">Enroll Now</a>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg-circles">
+                <div class="circle-deco circle-1"></div>
+                <div class="circle-deco circle-2"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-logo-wrap">
+                    <div class="hero-logo-circle">
+                        <div class="hero-logo-inner">WAG</div>
+                    </div>
+                </div>
+                <h1 class="hero-title">YOUR ONE DECISION<br>CAN MAKE YOUR<br><span class="text-blue">LIFE SUCCESSFUL</span></h1>
+                <p class="hero-subtitle">WAG IT INSTITUTE &mdash; SINCE 2022</p>
+                <p class="hero-tagline">"Your Success Decision!"</p>
+                <div class="hero-actions">
+                    <a href="#courses" class="btn btn-primary">EXPLORE COURSES</a>
+                    <a href="#enroll" class="btn btn-outline">ENROLL TODAY</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-circle-img">
+                    <div class="hero-circle-inner">
+                        <svg viewBox="0 0 200 200" class="hero-icon">
+                            <rect x="30" y="40" width="140" height="90" rx="5" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="4"/>
+                            <rect x="70" y="130" width="60" height="8" rx="2" fill="rgba(255,255,255,0.7)"/>
+                            <rect x="50" y="138" width="100" height="5" rx="2" fill="rgba(255,255,255,0.5)"/>
+                            <rect x="85" y="143" width="30" height="15" rx="2" fill="rgba(255,255,255,0.6)"/>
+                            <circle cx="100" cy="85" r="20" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+                            <text x="100" y="92" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="16" font-family="Oswald">WAG</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about-home" class="section about-home">
+            <div class="container">
+                <div class="about-card">
+                    <h2 class="section-brush-title">ABOUT WAG IT INSTITUTE</h2>
+                    <p>WAG IT Institute is a multi skills training institute. WAG provides high quality web development and graphic designing courses that enables newbies to learn new skills and grow there learning. WAG also provides basic and professional office courses, IT training solutions and beginner to advance web designing and graphic designing courses. You will be satisfied once you enter. Your one decision can make your life successful.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Courses -->
+        <section id="featured" class="section">
+            <div class="container">
+                <h2 class="section-title">FEATURED COURSES</h2>
+                <p class="section-subtitle">Explore our popular programs</p>
+                <div class="featured-grid">
+                    <div class="course-card" onclick="showCourseDetail('basic_it')">
+                        <div class="course-card-header">
+                            <span class="course-icon">&#128187;</span>
+                            <h3>BASIC IT COURSE</h3>
+                        </div>
+                        <div class="course-card-body">
+                            <div class="course-info-row"><span class="info-icon">&#9200;</span> 3 Months</div>
+                            <div class="course-info-row"><span class="info-icon">&#8377;</span> Rs 4,000/mo</div>
+                        </div>
+                        <div class="course-card-footer">VIEW COURSE</div>
+                    </div>
+                    <div class="course-card" onclick="showCourseDetail('graphic_designing')">
+                        <div class="course-card-header">
+                            <span class="course-icon">&#127912;</span>
+                            <h3>GRAPHIC DESIGNING</h3>
+                        </div>
+                        <div class="course-card-body">
+                            <div class="course-info-row"><span class="info-icon">&#9200;</span> 5 Months</div>
+                            <div class="course-info-row"><span class="info-icon">&#8377;</span> Rs 5,000/mo</div>
+                        </div>
+                        <div class="course-card-footer">VIEW COURSE</div>
+                    </div>
+                    <div class="course-card" onclick="showCourseDetail('web_development')">
+                        <div class="course-card-header">
+                            <span class="course-icon">&#127760;</span>
+                            <h3>WEB DEVELOPMENT</h3>
+                        </div>
+                        <div class="course-card-body">
+                            <div class="course-info-row"><span class="info-icon">&#9200;</span> 6 Months</div>
+                            <div class="course-info-row"><span class="info-icon">&#8377;</span> Rs 6,000/mo</div>
+                        </div>
+                        <div class="course-card-footer">VIEW COURSE</div>
+                    </div>
+                    <div class="course-card premium" onclick="showCourseDetail('dit')">
+                        <div class="premium-badge">PREMIUM</div>
+                        <div class="course-card-header">
+                            <span class="course-icon">&#127891;</span>
+                            <h3>DIT - DIPLOMA IN IT</h3>
+                        </div>
+                        <div class="course-card-body">
+                            <div class="course-info-row"><span class="info-icon">&#9200;</span> 1 Year</div>
+                            <div class="course-info-row"><span class="info-icon">&#8377;</span> Rs 4,000/mo</div>
+                        </div>
+                        <div class="course-card-footer">VIEW COURSE</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose WAG -->
+        <section class="section why-section">
+            <div class="container">
+                <h2 class="section-title">WHY CHOOSE WAG</h2>
+                <p class="section-subtitle">What makes us different</p>
+                <div class="why-grid">
+                    <div class="why-card">
+                        <div class="why-icon">&#11088;</div>
+                        <h3>Expert Trainers</h3>
+                        <p>Learn from industry professionals</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon">&#127942;</div>
+                        <h3>Certified Courses</h3>
+                        <p>Get certified upon completion</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon">&#128187;</div>
+                        <h3>Hands-on Practice</h3>
+                        <p>Practical lab sessions included</p>
+                    </div>
+                    <div class="why-card">
+                        <div class="why-icon">&#128200;</div>
+                        <h3>Career Growth</h3>
+                        <p>Freelancing & job placement support</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enroll CTA -->
+        <section class="section enroll-cta">
+            <div class="container">
+                <h2>ENROLL TODAY</h2>
+                <p>Start your journey to success</p>
+                <a href="#enroll" class="btn btn-white">EXPLORE COURSES</a>
+            </div>
+        </section>
+
+        <!-- All Courses -->
+        <section id="courses" class="section courses-section">
+            <div class="container">
+                <h2 class="section-title">OUR COURSES</h2>
+                <p class="section-subtitle">Explore programs that shape your career</p>
+
+                <div class="search-bar">
+                    <input type="text" id="courseSearch" placeholder="Search courses, topics..." oninput="filterCourses()">
+                </div>
+
+                <div class="filter-bar" id="filterBar">
+                    <button class="filter-btn active" data-category="All" onclick="setFilter('All', this)">All</button>
+                    <button class="filter-btn" data-category="IT" onclick="setFilter('IT', this)">IT</button>
+                    <button class="filter-btn" data-category="Graphic Design" onclick="setFilter('Graphic Design', this)">Graphic Design</button>
+                    <button class="filter-btn" data-category="Web Development" onclick="setFilter('Web Development', this)">Web Development</button>
+                    <button class="filter-btn" data-category="Video Editing" onclick="setFilter('Video Editing', this)">Video Editing</button>
+                    <button class="filter-btn" data-category="Diploma" onclick="setFilter('Diploma', this)">Diploma</button>
+                </div>
+
+                <div id="courseList" class="course-list"></div>
+            </div>
+        </section>
+
+        <!-- Course Detail Modal -->
+        <div id="courseModal" class="modal hidden">
+            <div class="modal-content">
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+                <div id="modalBody"></div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">ABOUT US</h2>
+                <p class="section-subtitle">Learn about our mission and values</p>
+
+                <div class="about-logo-area">
+                    <div class="about-logo-circle">
+                        <div class="about-logo-inner">WAG</div>
+                    </div>
+                    <h3>WAG IT INSTITUTE</h3>
+                    <div class="badge">SINCE 2022</div>
+                    <p class="italic">"Your Success Decision!"</p>
+                </div>
+
+                <div class="about-card">
+                    <h2 class="section-brush-title">WHO WE ARE</h2>
+                    <p>WAG IT Institute is a multi skills training institute. WAG provides high quality web development and graphic designing courses that enables newbies to learn new skills and grow there learning. WAG also provides basic and professional office courses, IT training solutions and beginner to advance web designing and graphic designing courses.</p>
+                    <p class="italic">You will be satisfied once you enter. Your one decision can make your life successful.</p>
+                </div>
+
+                <div class="mission-card">
+                    <div class="mission-header">
+                        <span>&#127963;</span>
+                        <h3>OUR MISSION</h3>
+                    </div>
+                    <p>To empower students with practical IT skills that enable them to succeed in the digital world. We are committed to providing quality education, hands-on training, and career guidance that transforms beginners into professionals.</p>
+                </div>
+
+                <h3 class="subsection-title">WHAT WE OFFER</h3>
+                <div class="offer-list">
+                    <div class="offer-item">
+                        <div class="offer-icon">&#128187;</div>
+                        <div><h4>Web Development</h4><p>Complete web development from HTML to PHP & MySQL</p></div>
+                    </div>
+                    <div class="offer-item">
+                        <div class="offer-icon">&#127912;</div>
+                        <div><h4>Graphic Designing</h4><p>Professional design tools including Photoshop, Illustrator & CorelDRAW</p></div>
+                    </div>
+                    <div class="offer-item">
+                        <div class="offer-icon">&#128421;</div>
+                        <div><h4>Office Courses</h4><p>Basic to professional office applications training</p></div>
+                    </div>
+                    <div class="offer-item">
+                        <div class="offer-icon">&#127891;</div>
+                        <div><h4>IT Training</h4><p>Comprehensive IT solutions and hardware training</p></div>
+                    </div>
+                    <div class="offer-item">
+                        <div class="offer-icon">&#128188;</div>
+                        <div><h4>Freelancing</h4><p>Online earning and freelancing skills development</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">CONTACT US</h2>
+                <p class="section-subtitle">Get in touch with us today</p>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">&#128100;</div>
+                        <div class="contact-label">C.E.O</div>
+                        <div class="contact-value">HASSAN LATIF</div>
+                    </div>
+                    <a href="tel:+923049219223" class="contact-card clickable">
+                        <div class="contact-icon">&#128222;</div>
+                        <div class="contact-label">ENROLL TODAY</div>
+                        <div class="contact-value">+92 304 9219223</div>
+                    </a>
+                    <a href="tel:+923125638049" class="contact-card clickable">
+                        <div class="contact-icon">&#128222;</div>
+                        <div class="contact-label">ENROLL TODAY</div>
+                        <div class="contact-value">+92 312 5638049</div>
+                    </a>
+                    <a href="https://maps.google.com/?q=WAG+IT+Institute+Husnain+Plaza+Kuri+Road+Rawalpindi" target="_blank" class="contact-card clickable">
+                        <div class="contact-icon">&#128205;</div>
+                        <div class="contact-label">FIND US</div>
+                        <div class="contact-value">WAG IT Institute, Husnain Plaza 1st Floor, Kuri Road, Rawalpindi, Pakistan</div>
+                    </a>
+                </div>
+
+                <div class="contact-actions">
+                    <a href="tel:+923049219223" class="btn btn-primary">CALL NOW</a>
+                    <a href="https://wa.me/923049219223" target="_blank" class="btn btn-whatsapp">WHATSAPP</a>
+                    <a href="https://maps.google.com/?q=WAG+IT+Institute+Husnain+Plaza+Kuri+Road+Rawalpindi" target="_blank" class="btn btn-outline">OPEN LOCATION</a>
+                </div>
+
+                <div class="office-hours">
+                    <h3>OFFICE HOURS</h3>
+                    <div class="hours-row"><span>Monday - Friday</span><span>9:00 AM - 8:00 PM</span></div>
+                    <div class="hours-row"><span>Saturday</span><span>9:00 AM - 6:00 PM</span></div>
+                    <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enrollment Section -->
+        <section id="enroll" class="section enroll-section">
+            <div class="container">
+                <h2 class="section-title">ENROLL NOW</h2>
+                <div class="enroll-banner">STUDENT ENROLLMENT FORM</div>
+
+                <form id="enrollForm" class="enroll-form" onsubmit="submitEnrollment(event)">
+                    <div class="form-group">
+                        <label>Student Name</label>
+                        <input type="text" name="name" required placeholder="Enter student name">
+                    </div>
+                    <div class="form-group">
+                        <label>Father/Guardian Name</label>
+                        <input type="text" name="fatherName" required placeholder="Enter guardian name">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" name="phone" required placeholder="Enter phone number">
+                    </div>
+                    <div class="form-group">
+                        <label>Email (Optional)</label>
+                        <input type="email" name="email" placeholder="Enter email address">
+                    </div>
+                    <div class="form-group">
+                        <label>Select Course</label>
+                        <select name="course" required>
+                            <option value="">-- Select Course --</option>
+                            <option value="Basic IT Course">Basic IT Course</option>
+                            <option value="Graphic Designing">Graphic Designing</option>
+                            <option value="Short Graphic">Short Graphic</option>
+                            <option value="DIT - Diploma in IT">DIT - Diploma in IT</option>
+                            <option value="Video Editing">Video Editing</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="CIT - Certificate in IT">CIT - Certificate in IT</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Preferred Class Timing</label>
+                        <select name="timing" required>
+                            <option value="">-- Select Timing --</option>
+                            <option value="Morning (9:00 AM - 12:00 PM)">Morning (9:00 AM - 12:00 PM)</option>
+                            <option value="Afternoon (1:00 PM - 4:00 PM)">Afternoon (1:00 PM - 4:00 PM)</option>
+                            <option value="Evening (5:00 PM - 8:00 PM)">Evening (5:00 PM - 8:00 PM)</option>
+                            <option value="Weekend (Saturday - Sunday)">Weekend (Saturday - Sunday)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message (Optional)</label>
+                        <textarea name="message" rows="3" placeholder="Any message for the institute..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">SUBMIT ENROLLMENT</button>
+                    <a href="tel:+923049219223" class="btn btn-outline btn-full">CALL NOW</a>
+                </form>
+
+                <div id="enrollSuccess" class="success-message hidden">
+                    <div class="success-icon">&#10004;</div>
+                    <h3>SUCCESS!</h3>
+                    <p>Your enrollment request has been submitted successfully! We will contact you shortly.</p>
+                    <button class="btn btn-primary" onclick="resetForm()">OK</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <div class="footer-logo">WAG</div>
+                        <h3>WAG IT INSTITUTE</h3>
+                        <p>"Your Success Decision!"</p>
+                        <p class="small">Since 2022</p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <a href="#home">Home</a>
+                        <a href="#courses">Courses</a>
+                        <a href="#about">About</a>
+                        <a href="#contact">Contact</a>
+                        <a href="#enroll">Enroll</a>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contact</h4>
+                        <p>&#128222; +92 304 9219223</p>
+                        <p>&#128222; +92 312 5638049</p>
+                        <p>&#128205; Husnain Plaza, Kuri Road, Rawalpindi</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 WAG IT Institute. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
